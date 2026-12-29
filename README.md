@@ -1,9 +1,13 @@
 # Banka ve Hesap Yönetim Sistemi
 
 C# Nesne Yönelimli Programlama dönem ödevi (Ödev 3).
+
 Ad: Abdullah Atçeken
+
 Numara: 251109017
+
 GitHub: -
+
 Yaptığı kısım: Tüm proje (Modeller, Arayüzler, Hatalar, Servisler/Banka, Program.cs, README.md, .gitignore)
 
 ## Çalıştırma
