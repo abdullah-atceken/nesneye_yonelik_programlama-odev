@@ -6,7 +6,7 @@ Ad: Abdullah Atçeken
 
 Numara: 251109017
 
-GitHub: -
+GitHub: -abdullahatceken4-create
 
 Yaptığı kısım: Tüm proje (Modeller, Arayüzler, Hatalar, Servisler/Banka, Program.cs, README.md, .gitignore)
 
