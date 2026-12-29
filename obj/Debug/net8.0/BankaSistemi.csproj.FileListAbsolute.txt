@@ -1,0 +1,16 @@
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.exe
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.deps.json
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.runtimeconfig.json
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.runtimeconfig.dev.json
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.dll
+D:\BankaSistemi\bin\Debug\net8.0\BankaSistemi.pdb
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.GeneratedMSBuildEditorConfig.editorconfig
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.AssemblyInfoInputs.cache
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.AssemblyInfo.cs
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.csproj.CoreCompileInputs.cache
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.dll
+D:\BankaSistemi\obj\Debug\net8.0\refint\BankaSistemi.dll
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.pdb
+D:\BankaSistemi\obj\Debug\net8.0\BankaSistemi.genruntimeconfig.cache
+D:\BankaSistemi\obj\Debug\net8.0\ref\BankaSistemi.dll
+D:\BankaSistemi\obj\Debug\net8.0\BankaSis.E3471A82.Up2Date
